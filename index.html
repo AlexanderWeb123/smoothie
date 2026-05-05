@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Berry Blast · Каталог смузи (макет)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== ПЛАШКА МУЛЯЖ ========== -->
+  <div class="mockup-bar">
+    <span>⚠️ МАКЕТ · ДЕМОНСТРАЦИОННЫЙ САЙТ · НЕ МАГАЗИН</span>
+  </div>
+
+  <!-- ========== ШАПКА ========== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <img src="./logo.png" alt="Berry Blast" class="logo-header">
+      <nav class="nav-desktop">
+        <a href="#hero">Главная</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#about">О смузи</a>
+        <a href="#how">Как заказать</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button class="btn-header">🛒 Корзина (0)</button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <img src="./bg-hero.png" alt="" class="hero-bg-img">
+    <div class="hero-overlay"></div>
+    <img src="./splash-1.png" alt="" class="splash splash-1">
+    <img src="./splash-2.png" alt="" class="splash splash-2">
+    <img src="./leaf-left.png" alt="" class="hero-leaf-left">
+    <img src="./leaf-right.png" alt="" class="hero-leaf-right">
+    <div class="hero-content">
+      <img src="./logo-white.png" alt="Berry Blast" class="hero-logo">
+      <h1 class="hero-title">Berry Blast</h1>
+      <p class="hero-subtitle">10 взрывных вкусов · 100% натурально · дикая свежесть</p>
+      <div class="hero-icons">
+        <div class="hero-icon"><img src="./icon-vegan.png" alt=""> Vegan</div>
+        <div class="hero-icon"><img src="./icon-gluten-free.png" alt=""> Без глютена</div>
+        <div class="hero-icon"><img src="./icon-sugar-free.png" alt=""> Без сахара</div>
+      </div>
+      <a href="#catalog" class="btn-hero">Смотреть каталог ↓</a>
+    </div>
+    <img src="./berry-cluster.png" alt="" class="hero-berries">
+  </section>
+
+  <!-- ========== ВОЛНА-РАЗДЕЛИТЕЛЬ ========== -->
+  <div class="wave-divider">
+    <img src="./wave-bottom.svg" alt="">
+  </div>
+
+  <!-- ========== КАТАЛОГ (СЛАЙДЕР) ========== -->
+  <section class="catalog" id="catalog">
+    <div class="section-header">
+      <h2>Выбери свой смузи</h2>
+      <p>Листай карточки и найди идеальный вкус</p>
+    </div>
+
+    <div class="slider-wrapper">
+      <button class="slider-arrow slider-arrow-left" id="sliderPrev">
+        <img src="./icon-arrow-left.png" alt="←">
+      </button>
+
+      <div class="slider-track" id="sliderTrack">
+        <!-- Карточка 1 -->
+        <div class="smoothie-card">
+          <img src="./card-berry.png" alt="Berry Blast" class="card-glass">
+          <img src="./splash-1.png" alt="" class="card-splash">
+          <h3>Berry Blast</h3>
+          <div class="card-tags">
+            <span><img src="./strawberry.png" alt=""> Клубника</span>
+            <span><img src="./blueberry.png" alt=""> Черника</span>
+            <span><img src="./mint.png" alt=""> Мята</span>
+          </div>
+          <div class="card-badges">
+            <img src="./icon-vegan.png" alt=""><img src="./icon-gluten-free.png" alt=""><img src="./icon-cold.png" alt="">
+          </div>
+          <div class="card-price">350 ₽</div>
+          <button class="card-btn">В корзину</button>
+        </div>
+
+        <!-- Карточка 2 -->
+        <div class="smoothie-card">
+          <img src="./card-mango.png" alt="Mango Sunrise" class="card-glass">
+          <img src="./splash-2.png" alt="" class="card-splash">
+          <h3>Mango Sunrise</h3>
+          <div class="card-tags">
+            <span><img src="./mango.png" alt=""> Манго</span>
+            <span><img src="./passionfruit.png" alt=""> Маракуйя</span>
+            <span><img src="./banana.png" alt=""> Банан</span>
+          </div>
+          <div class="card-badges">
+            <img src="./icon-vegan.png" alt=""><img src="./icon-sugar-free.png" alt=""><img src="./icon-energy.png" alt="">
+          </div>
+          <div class="card-price">380 ₽</div>
+          <button class="card-btn">В корзину</button>
+        </div>
+
+        <!-- Карточка 3 -->
+        <div class="smoothie-card">
+          <img src="./card-green.png" alt="Green Detox" class="card-glass">
+          <img src="./splash-3.png" alt="" class="card-splash">
+          <h3>Green Detox</h3>
+          <div class="card-tags">
+            <span><img src="./spinach.png" alt=""> Шпинат</span>
+            <span><img src="./apple.png" alt=""> Яблоко</span>
+            <span><img src="./lime.png" alt=""> Лайм</span>
+          </div>
+          <div class="card-badges">
+            <img src="./icon-detox.png" alt=""><img src="./icon-vegan.png" alt=""><img src="./icon-natural.png" alt="">
+          </div>
+          <div class="card-price">320 ₽</div>
+          <button class="card-btn">В корзину</button>
+        </div>
+
+        <!-- Карточка 4 -->
+        <div class="smoothie-card">
+          <img src="./card-cocos.png" alt="Coco Loco" class="card-glass">
+          <img src="./splash-1.png" alt="" class="card-splash">
+          <h3>Coco Loco</h3>
+          <div class="card-tags">
+            <span><img src="./cocos.png" alt=""> Кокос</span>
+            <span><img src="./pineapple.png" alt=""> Ананас</span>
+            <span><img src="./vanilla.png" alt=""> Ваниль</span>
+          </div>
+          <div class="card-badges">
+            <img src="./icon-vegan.png" alt=""><img src="./icon-gluten-free.png" alt=""><img src="./icon-fresh.png" alt="">
+          </div>
+          <div class="card-price">400 ₽</div>
+          <button class="card-btn">В корзину</button>
+        </div>
+
+        <!-- Карточка 5 -->
+        <div class="smoothie-card">
+          <img src="./card-choco.png" alt="Choco Protein" class="card-glass">
+          <img src="./splash-2.png" alt="" class="card-splash">
+          <h3>Choco Protein</h3>
+          <div class="card-tags">
+            <span><img src="./banana.png" alt=""> Банан</span>
+            <span><img src="./cacao.png" alt=""> Какао</span>
+            <span><img src="./honey.png" alt=""> Мёд</span>
+          </div>
+          <div class="card-badges">
+            <img src="./icon-protein.png" alt=""><img src="./icon-energy.png" alt=""><img src="./icon-gluten-free.png" alt="">
+          </div>
+          <div class="card-price">420 ₽</div>
+          <button class="card-btn">В корзину</button>
+        </div>
+
+        <!-- Карточка 6 -->
+        <div class="smoothie-card">
+          <img src="./card-avocado.png" alt="Avocado Dream" class="card-glass">
+          <img src="./splash-3.png" alt="" class="card-splash">
+          <h3>Avocado Dream</h3>
+          <div class="card-tags">
+            <span><img src="./avocado.png" alt=""> Авокадо</span>
+            <span><img src="./lime.png" alt=""> Лайм</span>
+            <span><img src="./mint.png" alt=""> Мята</span>
+          </div>
+          <div class="card-badges">
+            <img src="./icon-vegan.png" alt=""><img src="./icon-sugar-free.png" alt=""><img src="./icon-natural.png" alt="">
+          </div>
+          <div class="card-price">390 ₽</div>
+          <button class="card-btn">В корзину</button>
+        </div>
+
+        <!-- Карточка 7 -->
+        <div class="smoothie-card">
+          <img src="./card-raspberry.png" alt="Raspberry Kiss" class="card-glass">
+          <img src="./splash-1.png" alt="" class="card-splash">
+          <h3>Raspberry Kiss</h3>
+          <div class="card-tags">
+            <span><img src="./raspberry.png" alt=""> Малина</span>
+            <span><img src="./banana.png" alt=""> Банан</span>
+            <span><img src="./vanilla.png" alt=""> Ваниль</span>
+          </div>
+          <div class="card-badges">
+            <img src="./icon-vegan.png" alt=""><img src="./icon-gluten-free.png" alt=""><img src="./icon-fresh.png" alt="">
+          </div>
+          <div class="card-price">360 ₽</div>
+          <button class="card-btn">В корзину</button>
+        </div>
+
+        <!-- Карточка 8 -->
+        <div class="smoothie-card">
+          <img src="./card-peach.png" alt="Peach Cloud" class="card-glass">
+          <img src="./splash-2.png" alt="" class="card-splash">
+          <h3>Peach Cloud</h3>
+          <div class="card-tags">
+            <span><img src="./peach.png" alt=""> Персик</span>
+            <span><img src="./vanilla.png" alt=""> Ваниль</span>
+            <span><img src="./honey.png" alt=""> Мёд</span>
+          </div>
+          <div class="card-badges">
+            <img src="./icon-vegan.png" alt=""><img src="./icon-sugar-free.png" alt=""><img src="./icon-natural.png" alt="">
+          </div>
+          <div class="card-price">370 ₽</div>
+          <button class="card-btn">В корзину</button>
+        </div>
+
+        <!-- Карточка 9 -->
+        <div class="smoothie-card">
+          <img src="./card-acai.png" alt="Acai Power" class="card-glass">
+          <img src="./splash-3.png" alt="" class="card-splash">
+          <h3>Acai Power</h3>
+          <div class="card-tags">
+            <span><img src="./acai.png" alt=""> Асаи</span>
+            <span><img src="./banana.png" alt=""> Банан</span>
+            <span><img src="./strawberry.png" alt=""> Клубника</span>
+          </div>
+          <div class="card-badges">
+            <img src="./icon-energy.png" alt=""><img src="./icon-vegan.png" alt=""><img src="./icon-gluten-free.png" alt="">
+          </div>
+          <div class="card-price">440 ₽</div>
+          <button class="card-btn">В корзину</button>
+        </div>
+
+        <!-- Карточка 10 -->
+        <div class="smoothie-card">
+          <img src="./card-citrus.png" alt="Citrus Burst" class="card-glass">
+          <img src="./splash-1.png" alt="" class="card-splash">
+          <h3>Citrus Burst</h3>
+          <div class="card-tags">
+            <span><img src="./orange.png" alt=""> Апельсин</span>
+            <span><img src="./ginger.png" alt=""> Имбирь</span>
+            <span><img src="./lime.png" alt=""> Лайм</span>
+          </div>
+          <div class="card-badges">
+            <img src="./icon-detox.png" alt=""><img src="./icon-cold.png" alt=""><img src="./icon-natural.png" alt="">
+          </div>
+          <div class="card-price">330 ₽</div>
+          <button class="card-btn">В корзину</button>
+        </div>
+      </div>
+
+      <button class="slider-arrow slider-arrow-right" id="sliderNext">
+        <img src="./icon-arrow-right.png" alt="→">
+      </button>
+    </div>
+
+    <!-- Индикатор скролла -->
+    <div class="slider-dots" id="sliderDots"></div>
+  </section>
+
+  <!-- ========== О СМУЗИ ========== -->
+  <section class="about" id="about" style="background-image: url('./bg-blur-berry.png');">
+    <div class="about-inner">
+      <div class="about-text">
+        <h2>Почему наш смузи?</h2>
+        <ul>
+          <li><img src="./icon-fresh.png" alt=""> <strong>100% свежие фрукты</strong> — никаких консервантов</li>
+          <li><img src="./icon-natural.png" alt=""> <strong>Без добавленного сахара</strong> — только природная сладость</li>
+          <li><img src="./icon-cold.png" alt=""> <strong>Холодный отжим</strong> — сохраняем все витамины</li>
+          <li><img src="./icon-delivery.png" alt=""> <strong>Доставка за 20 минут</strong> — ещё холоднее, чем в кафе</li>
+        </ul>
+      </div>
+      <img src="./glass-berry.png" alt="Berry Blast" class="about-glass">
+      <img src="./splash-2.png" alt="" class="about-splash">
+    </div>
+  </section>
+
+  <!-- ========== КАК ЗАКАЗАТЬ ========== -->
+  <section class="how" id="how" style="background-image: url('./bg-blur-tropical.png');">
+    <h2>Как заказать</h2>
+    <div class="steps">
+      <div class="step">
+        <span class="step-num">1</span>
+        <h3>Выбери смузи</h3>
+        <p>Листай каталог и найди свой вкус</p>
+      </div>
+      <div class="step">
+        <span class="step-num">2</span>
+        <h3>Добавь в корзину</h3>
+        <p>Можно сразу несколько вкусов</p>
+      </div>
+      <div class="step">
+        <span class="step-num">3</span>
+        <h3>Оплати онлайн</h3>
+        <p>Картой или СБП — безопасно</p>
+      </div>
+      <div class="step">
+        <span class="step-num">4</span>
+        <h3>Получи за 20 мин</h3>
+        <p>Курьер привезёт охлаждённым 🧊</p>
+      </div>
+    </div>
+    <img src="./bg-pattern-dots.png" alt="" class="how-pattern">
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="faq" id="faq" style="background-image: url('./bg-wood.png');">
+    <h2>Частые вопросы</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Из чего делают смузи?</summary>
+        <p>Только из свежих фруктов, ягод и натуральных добавок. Без консервантов, красителей и сахара.</p>
+      </details>
+      <details>
+        <summary>Сколько хранится смузи?</summary>
+        <p>Лучше выпить сразу. В холодильнике — до 12 часов, но мы рекомендуем не тянуть 😉</p>
+      </details>
+      <details>
+        <summary>Можно ли без лактозы?</summary>
+        <p>Да! Все наши смузи на растительном молоке (кокосовое, миндальное) или на воде.</p>
+      </details>
+      <details>
+        <summary>Где вы находитесь?</summary>
+        <p>Это макет, поэтому мы везде и нигде одновременно. Но представим, что в центре города 🏙️</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ========== ФУТЕР ========== -->
+  <footer class="footer" style="background-image: url('./bg-marble.png');">
+    <img src="./logo-white.png" alt="" class="footer-logo">
+    <div class="footer-links">
+      <a href="#catalog">Каталог</a>
+      <a href="#about">О нас</a>
+      <a href="#how">Доставка</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="footer-icons">
+      <img src="./icon-vegan.png" alt=""><img src="./icon-gluten-free.png" alt=""><img src="./icon-sugar-free.png" alt=""><img src="./icon-natural.png" alt="">
+    </div>
+    <p class="footer-disclaimer">⚠️ Это макет. Сайт не настоящий. Смузи виртуальные.</p>
+    <p class="footer-copy">© 2026 Berry Blast (муляж)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
